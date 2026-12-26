@@ -15,7 +15,16 @@ Pinged across the two VLANs.
 
 ![Ping result](ping.png)
 
-## Files
-Open the `.pkt` file in Packet Tracer. Switch and router configurations are in the `.txt` files.
+## Configuration checks
 
-[Full write-up](https://nextwork.ai/nishan-sm/docs/278242a4-4b48-453f-9bc5-4170e27dbd18)
+VLAN port assignments:
+![Switch VLANs](switch.png)
+
+Router interfaces:
+![Router interfaces](router.png)
+
+DHCP address received by a Sales PC:
+![DHCP](DHCP.png)
+
+## Files
+Open `office_Network.pkt` in Cisco Packet Tracer to explore the network.
